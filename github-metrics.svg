@@ -1356,7 +1356,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>HyNetworks/hysteria-realm-server</span>
-                                        <span>starred 2 hours ago</span>
+                                        <span>starred 6 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Rendezvous server for Hysteria Realms</div>
@@ -1403,7 +1403,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>canonical/wlcs</span>
-                                        <span>starred 2 hours ago</span>
+                                        <span>starred 7 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Wayland Conformance Test Suite</div>
@@ -1560,7 +1560,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 25 Dec 2026, 11:54:48 (timezone America/New_York) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 25 Dec 2026, 16:43:04 (timezone America/New_York) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
